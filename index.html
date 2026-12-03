@@ -304,12 +304,12 @@
   <div class="about-grid">
     <div class="reveal">
       <p>I'm an MSc Astrophysical Sciences student at the Centre for Space Research, North-West University, and I hold a BSc Honours in Physics. My research on the ionosphere, geomagnetic storms and cosmic rays taught me to work carefully with large, noisy scientific datasets.</p>
-      <p>Now I apply that care to industry data. As a Data Engineer Intern at BrightLearn Academy, I build Airflow DAGs and dbt models that load APIs, AWS S3 and databases into Snowflake. In my own time I build end-to-end projects on South African public data, with tests and CI/CD in every one.</p>
+      <p>Now I apply that care as a Junior Data Engineer, building end-to-end projects on South African public data: an Azure lakehouse orchestrated with Airflow and modelled with dbt, an ELT pipeline into a DuckDB warehouse, and honest model evaluation. Every project has tests and CI/CD.</p>
       <div class="stats">
-        <div class="stat"><b data-count="12" data-suffix="+">0</b><span>Airflow DAGs maintained</span></div>
-        <div class="stat"><b data-count="28" data-suffix="%">0</b><span>faster transformations after dbt migration</span></div>
-        <div class="stat"><b data-count="3" data-suffix="M+">0</b><span>rows a week through an optimised job</span></div>
-        <div class="stat"><b data-count="35" data-suffix="%">0</b><span>fewer recurring data quality issues</span></div>
+        <div class="stat"><b data-count="4" data-suffix="">0</b><span>public end-to-end projects, all with CI</span></div>
+        <div class="stat"><b data-count="44" data-suffix="">0</b><span>automated dbt and pytest data tests</span></div>
+        <div class="stat"><b data-count="88" data-suffix="%">0</b><span>fraud recall at the cost-optimal threshold</span></div>
+        <div class="stat"><b data-count="39" data-suffix="%">0</b><span>lower expected fraud cost vs the default</span></div>
       </div>
     </div>
     <div class="skills reveal">
@@ -405,13 +405,13 @@
     <div class="item reveal">
       <div class="when">Jun 2026 – Present</div>
       <div>
-        <h3>Data Engineer Intern (Bootcamp)</h3>
-        <p class="org">BrightLearn Academy</p>
+        <h3>Data Engineering Student</h3>
+        <p class="org">BrightLearn Academy · Project: <a href="https://github.com/ThatoMaja-DataScience/sa-macro-lakehouse-azure" target="_blank" rel="noopener">SA Macro Lakehouse on Azure</a></p>
         <ul>
-          <li>Build and maintain 12+ Airflow DAGs that load APIs, AWS S3 and internal databases into Snowflake.</li>
-          <li>Migrated 20+ legacy SQL scripts into modular dbt models, cutting transformation runtime by 28%.</li>
-          <li>Added dbt and custom SQL quality tests across 25+ critical tables, reducing recurring issues by 35%.</li>
-          <li>Refactored a 3M+ rows-a-week ingestion job, reducing its runtime from 45 to 26 minutes.</li>
+          <li>Built a bronze/silver/gold lakehouse on Azure Data Lake Storage Gen2 ingesting four SA macro series from the FRED API.</li>
+          <li>Orchestrated it with an Airflow DAG using dynamic task mapping, retries and idempotent reruns.</li>
+          <li>Modelled silver and gold layers with dbt, guarded by a quality gate and 16 dbt tests.</li>
+          <li>Provisioned the infrastructure with Terraform; CI runs the full pipeline on the Azurite emulator.</li>
         </ul>
       </div>
     </div>
